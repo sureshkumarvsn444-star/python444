@@ -1,0 +1,71 @@
+print("Task_1 - Create a set from a list and observe that duplicates are removed")
+
+# Create a list with duplicate values
+my_list = [10, 20, 30, 20, 40, 10, 50, 30]
+
+# Convert list into a set
+my_set = set(my_list)
+
+# Print the results
+print("Original List:", my_list)
+print("Set:", my_set)
+
+print("\n")
+print("Task_2 - Add one element with add() and several with update()")
+# Create a set
+my_set = {10, 20, 30}
+
+# Add one element using add()
+my_set.add(40)
+print("After add():", my_set)
+
+# Add multiple elements using update()
+my_set.update([50, 60, 70])
+print("After update():", my_set)
+
+print("\n")
+print("Task_3 - Remove an element using remove(), discard(), and pop(), and explain the difference")
+# Create a set
+my_set = {10, 20, 30, 40, 50}
+
+# Using remove()
+my_set.remove(20)
+print("After remove():", my_set)
+
+# Using discard()
+my_set.discard(30)
+print("After discard():", my_set)
+
+# Using pop()
+removed_element = my_set.pop()
+print("Popped Element:", removed_element)
+print("After pop():", my_set)
+
+
+print("\n")
+print("task_4 - Find the union of two sets")
+# Create two sets
+set1 = {10, 20, 30, 40}
+set2 = {30, 40, 50, 60}
+
+# Find union using union()
+result = set1.union(set2)
+
+# Print the result
+print("Set 1:", set1)
+print("Set 2:", set2)
+print("Union:", result)
+
+print("\n")
+print("Task_5 - Find the intersection of two sets")
+# Create two sets
+set1 = {10, 20, 30, 40}
+set2 = {30, 40, 50, 60}
+
+# Find intersection using intersection()
+result = set1.intersection(set2)
+
+# Print the result
+print("Set 1:", set1)
+print("Set 2:", set2)
+print("Intersection:", result)
