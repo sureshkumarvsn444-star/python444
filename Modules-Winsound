@@ -1,4 +1,5 @@
 import winsound
 # Simple beep sound winsound.Beep(1000, 500)
 # Play another beep
-winsound.Beep(1500, 1000) print("Sound Completed")
+winsound.Beep(1500, 1000) 
+print("Sound Completed")
