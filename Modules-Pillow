@@ -1,0 +1,12 @@
+#pip install pillow
+from PIL import Image, ImageDraw
+# Create a new image
+img = Image.new("RGB", (500, 300), "lightblue")
+draw = ImageDraw.Draw(img)
+draw.text((150, 130), "Hello Python!", fill="black")
+img.save("python_image.png")
+img.show()
+print("Image Created Successfully") from PIL import Image
+img = Image.open("python_image.png") print("Original Size:", img.size)
+resized img.resize((250, 150))
+resized.save("resized_image.png") print("Image Resized Successfully")
