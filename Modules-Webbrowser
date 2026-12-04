@@ -1,0 +1,7 @@
+import webbrowser
+# Open Google
+webbrowser.open("https://www.google.com")
+# Open YouTube
+webbrowser.open("https://www.youtube.com")
+# Open a specific website
+webbrowser.open("https://www.python.org")
