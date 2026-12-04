@@ -1,0 +1,13 @@
+#pip install pywhatkit
+import pywhatkit
+phone = "+910987654321"
+message = "Hello! Welcome to Python Automation."
+# Schedule WhatsApp message
+pywhatkit.sendwhatmsg(
+phone,
+message,
+12,
+30)
+print("WhatsApp Message Scheduled")
+pywhatkit.playonyt("Python Programming Tutorial")
+print("YouTube Video Opened")
