@@ -1,0 +1,17 @@
+#pip install beautifulsoup4
+from bs4 import BeautifulSoup
+#take the file using file handling and make webscrap
+file = open("code.html","r")
+html_code = file.read()
+#print(html_code)
+# Parse HTML
+soup = BeautifulSoup(html_code, "html.parser")
+# Extract title
+print("Title:", soup.title.text)
+# Extract heading
+print("Heading:", soup.h1.text)
+# Extract all paragraphs
+paragraphs = soup.find_all("p")
+for p in paragraphs:
+    print("Paragraph:", p.text)
+
