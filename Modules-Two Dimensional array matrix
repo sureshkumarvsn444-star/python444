@@ -1,0 +1,22 @@
+#python -m pip install numpy
+# Two-dimensional array matrix = np.array([
+import numpy as np
+# Create an array
+numbers = np.array([10, 20, 30, 40, 50])
+print("Array:", numbers)
+# Array operations
+print("Addition:", numbers + 5)
+print("Multiplication:", numbers * 2)
+# Mathematical operations
+print("Sum:", np.sum(numbers))
+print("Average:", np.mean(numbers))
+print("Maximum:", np.max(numbers))
+print("Minimum:", np.min(numbers))
+      ([1, 2, 3],
+       [4, 5, 6])
+       ])
+print("Matrix:")
+print(matrix)
+print("Matrix Shape:", matrix.shape)
+print("Matrix Transpose:")
+print(matrix.T)
