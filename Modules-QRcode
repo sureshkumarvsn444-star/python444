@@ -1,0 +1,10 @@
+#pip install "qrcode[pil]"
+import qrcode
+data = "https://www.livewiresalem.com"
+# Generate QR code
+qr=qrcode.make(data)
+# Save QR code
+qr.save("Iwwebsiteqr.png")
+# Display QR code
+qr.show()
+print("QR Code Generated Successfully")
