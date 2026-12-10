@@ -1,6 +1,6 @@
 #pip install "qrcode[pil]"
 import qrcode
-data = "https://www.livewiresalem.com"
+data = "https://www.google.com"
 # Generate QR code
 qr=qrcode.make(data)
 # Save QR code
