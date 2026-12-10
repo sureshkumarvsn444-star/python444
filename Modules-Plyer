@@ -1,0 +1,16 @@
+#pip install plyer
+from plyer import notification
+import time
+notification.notify(
+title="Python Notification",
+message="Your task has been completed successfully!",
+app_name="Python Application",
+timeout=10
+)
+print("Notification Sent")
+while True:
+           notification.notify(
+           title="Exam Reminder",
+           message="Your Python exam preparation starts now!",
+           timeout=5)
+           time.sleep(60)
