@@ -1,0 +1,14 @@
+import pyttsx3
+engine = pyttsx3.init()
+# Set speaking speed
+engine.setProperty("rate", 150)
+# Set volume
+engine.setProperty("volume", 1.0)
+# Get available voices
+voices = engine.getProperty("voices")
+print("Available Voices:", len(voices))
+# Convert text into speech
+engine.say("Welcome to Python Programming")
+engine.say("This is text to speech conversion")
+engine.runAndWait()
+print("Speech Completed")
